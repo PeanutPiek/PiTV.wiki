@@ -56,7 +56,7 @@ The last step to install Lirc is to adjust the file /etc/lirc/hardware.conf and 
     LIRCD_CONF=""
     LIRCMD_CONF=""
 
-At this point, all requirements are installed and should work correctly. Now you got to install the PiTV Application. You have download the PiTV.jar from this Repository and put it into a folder your choice, where you want to install the Application.
+At this point, all requirements are installed and should work correctly. Now you got to install the PiTV Application. You have to download the PiTV.jar from this Repository and put it into a folder your choice, where you want to install the Application.
 
     wget [Placeholder: PiTV.jar-URL]
 
