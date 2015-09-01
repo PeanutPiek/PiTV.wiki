@@ -6,4 +6,4 @@ pitv/
 
 The main folder of the PiTV contains the configuration File (see [Configuration](https://github.com/PeanutPiek/PiTV/wiki/configuration)) and different Folders, like the following:
 
-  - The Folder act contains all currently implemented Activities.
+  - The Folder act contains all currently implemented Activities .jar Files.
